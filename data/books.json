@@ -1,0 +1,12 @@
+[
+  {"id": "bk-001", "title": "Fluent Python", "author": "Luciano Ramalho", "publication_year": 2015},
+  {"id": "bk-002", "title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "publication_year": 2017},
+  {"id": "bk-003", "title": "Clean Code", "author": "Robert C. Martin", "publication_year": 2008},
+  {"id": "bk-004", "title": "Deep Learning", "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville", "publication_year": 2016},
+  {"id": "bk-005", "title": "Hands-On Machine Learning", "author": "Aurelien Geron", "publication_year": 2017},
+  {"id": "bk-006", "title": "The Pragmatic Programmer", "author": "Andrew Hunt, David Thomas", "publication_year": 1999},
+  {"id": "bk-007", "title": "Security Engineering", "author": "Ross Anderson", "publication_year": 2001},
+  {"id": "bk-008", "title": "Build a Large Language Model (From Scratch)", "author": "Sebastian Raschka", "publication_year": 2024},
+  {"id": "bk-009", "title": "", "author": "Nobody", "publication_year": 2020},
+  {"id": "bk-010", "title": "SQLite Pocket Guide", "author": null, "publication_year": "unknown"}
+]

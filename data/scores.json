@@ -1,0 +1,14 @@
+[
+  {"student_id": 1, "name": "Aarav", "score": 78},
+  {"student_id": 2, "name": "Diya", "score": 92},
+  {"student_id": 3, "name": "Kabir", "score": 64},
+  {"student_id": 4, "name": "Ananya", "score": 85},
+  {"student_id": 5, "name": "Rohan", "score": 71},
+  {"student_id": 6, "name": "Isha", "score": 88},
+  {"student_id": 7, "name": "Vihaan", "score": 55},
+  {"student_id": 8, "name": "Meera", "score": 97},
+  {"student_id": 9, "name": "Arjun", "score": 69},
+  {"student_id": 10, "name": "Saanvi", "score": 81},
+  {"student_id": 11, "name": "Kunal", "score": "absent"},
+  {"student_id": 12, "name": "Priya", "score": 104}
+]
