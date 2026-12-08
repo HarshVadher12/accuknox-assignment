@@ -2,7 +2,9 @@
 
 Harsh Vadher · B.Tech CSE (Software Engineering), VIT Vellore · [github.com/HarshVadher12](https://github.com/HarshVadher12)
 
-Three small, tested Python tools:
+> **Written answers for every part of the assignment** (Problem Statement 1, Assignment 2 and Assignment 3), including the LLM chatbot architecture diagram, are in **[ANSWERS.md](ANSWERS.md)**.
+
+Three small, tested Python tools for Problem Statement 1:
 
 | Task | Script | What it does |
 | --- | --- | --- |
