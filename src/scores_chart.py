@@ -1,8 +1,6 @@
 """Task 2 - Fetch student test scores from an API, compute the average, and plot a bar chart.
 
-Expected API response (assumption, documented in README):
-    [{"student_id": 1, "name": "Aarav", "score": 78}, ...]
-or {"students": [...]} with the same objects. Scores are on a 0-100 scale.
+Scores are on a 0-100 scale.
 
 Usage:
     python src/mock_api.py &                                   # local API with sample data

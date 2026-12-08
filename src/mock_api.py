@@ -1,6 +1,5 @@
 """Local mock REST API so every task runs offline and in tests.
 
-Endpoints:
     GET /books   -> JSON list of {id, title, author, publication_year}
     GET /scores  -> JSON list of {student_id, name, score}
 

@@ -1,11 +1,7 @@
-"""Task 1 - Fetch books from a REST API, store them in SQLite, and display them.
-
-Default source: the public Open Library search API (no key needed).
-Any API that returns a JSON list of {title, author, publication_year} also works,
-so the script can be pointed at the bundled mock API for offline runs.
+"""Task 1 - Fetch books from a REST API, store them in SQLite, and display them.0
 
 Usage:
-    python src/books_to_sqlite.py                       # Open Library, query "python"
+    python src/books_to_sqlite.py    (Open Library, query python)
     python src/books_to_sqlite.py --query "clean code"
     python src/books_to_sqlite.py --url http://127.0.0.1:8000/books
 """
